@@ -2,13 +2,17 @@ import type { Metadata } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "Mrittick Deb — Full Stack Developer & ML Engineer",
+  title: "Mrittick Deb — Software Testing Engineer & Full Stack Developer",
   description:
-    "Portfolio of Mrittick Deb — Computer Science student at LPU. Full Stack Developer, ML Engineer, Flutter Developer, and Open Source Contributor building end-to-end products.",
+    "Portfolio of Mrittick Deb — Software Testing Engineer at Econship Tech Private Limited. Full Stack Developer, AI/ML & RAG Engineer, and React Native/Flutter Developer building scalable end-to-end products.",
   keywords: [
     "Mrittick Deb",
+    "Software Testing Engineer",
+    "Econship",
     "Full Stack Developer",
-    "ML Engineer",
+    "AI/ML Engineer",
+    "Playwright",
+    "React Native",
     "Flutter Developer",
     "React",
     "Next.js",
@@ -16,9 +20,9 @@ export const metadata: Metadata = {
   ],
   authors: [{ name: "Mrittick Deb" }],
   openGraph: {
-    title: "Mrittick Deb — Full Stack Developer & ML Engineer",
+    title: "Mrittick Deb — Software Testing Engineer & Full Stack Developer",
     description:
-      "Building end-to-end products — from pixel-perfect apps to intelligent ML systems.",
+      "Software Testing Engineer @ Econship building AI-driven automation, full-stack platforms, and intelligent AI systems.",
     type: "website",
   },
 };
