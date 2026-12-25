@@ -43,10 +43,15 @@ import {
     SiAmazonec2,
     SiSupabase,
     SiHuggingface,
+    SiJenkins,
+    SiSelenium,
+    SiAppium,
+    SiJest,
 } from "react-icons/si";
 import { 
     TbBrain, TbChartBar, TbApi, TbBrandOauth, TbMail, TbPlug, TbWebhook, TbBell,
-    TbBolt, TbCode, TbVideo, TbLink, TbHierarchy, TbDatabaseSearch, TbRobot
+    TbBolt, TbCode, TbVideo, TbLink, TbHierarchy, TbDatabaseSearch, TbRobot,
+    TbTestPipe, TbDatabase, TbStack2, TbSparkles
 } from "react-icons/tb";
 
 // Map skill names to icons
@@ -59,6 +64,7 @@ const skillIconMap: Record<string, React.ReactNode> = {
     "Dart 3.0+": <SiDart size={20} />,
     "C": <SiC size={20} />,
     "React.js 18": <SiReact size={20} />,
+    "React Native": <SiReact size={20} />,
     "Next.js": <SiNextdotjs size={20} />,
     "Tailwind CSS": <SiTailwindcss size={20} />,
     "Node.js 18+": <SiNodedotjs size={20} />,
@@ -91,14 +97,26 @@ const skillIconMap: Record<string, React.ReactNode> = {
     "RapidAPI": <TbApi size={20} />,
     "Judge0": <TbCode size={20} />,
     "LiveKit": <TbVideo size={20} />,
+    "BullMQ": <TbStack2 size={20} />,
+    "Yjs": <TbLink size={20} />,
+    "SSMS": <TbDatabase size={20} />,
     "Resend": <TbMail size={20} />,
     "Docker": <SiDocker size={20} />,
     "Docker Compose": <SiDocker size={20} />,
+    "GitHub Actions": <SiGithubactions size={20} />,
     "GitHub Actions CI/CD": <SiGithubactions size={20} />,
+    "Jenkins": <SiJenkins size={20} />,
     "Nginx": <SiNginx size={20} />,
+    "AWS": <SiAmazonec2 size={20} />,
     "AWS EC2": <SiAmazonec2 size={20} />,
     "Git": <SiGit size={20} />,
     "Postman": <SiPostman size={20} />,
+    "Postman API": <SiPostman size={20} />,
+    "Playwright": <TbTestPipe size={20} />,
+    "Selenium": <SiSelenium size={20} />,
+    "Appium": <SiAppium size={20} />,
+    "Jest": <SiJest size={20} />,
+    "Claude Code": <TbSparkles size={20} />,
     "Jupyter Notebook": <SiJupyter size={20} />,
     "Cloudinary": <SiCloudinary size={20} />,
     "Linux": <SiLinux size={20} />,

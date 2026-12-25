@@ -2,13 +2,15 @@
 
 import { useRef } from "react";
 import { motion, useInView } from "framer-motion";
-import { Award, Shield, GitBranch, GraduationCap, Calendar, ExternalLink, type LucideIcon } from "lucide-react";
+import { Award, Shield, GitBranch, GraduationCap, Calendar, ExternalLink, Rocket, Sparkles, type LucideIcon } from "lucide-react";
 import { certifications, achievements, education } from "@/data/portfolio";
 
 const achievementIcons: Record<string, LucideIcon> = {
     trophy: Award,
     shield: Shield,
     gitBranch: GitBranch,
+    rocket: Rocket,
+    sparkles: Sparkles,
 };
 
 export default function Certifications() {
@@ -65,7 +67,7 @@ export default function Certifications() {
                     transition={{ delay: 0.2 }}
                     style={{
                         display: "grid",
-                        gridTemplateColumns: "repeat(3, 1fr)",
+                        gridTemplateColumns: "repeat(auto-fit, minmax(220px, 1fr))",
                         gap: "1.25rem",
                         marginBottom: "3rem",
                     }}

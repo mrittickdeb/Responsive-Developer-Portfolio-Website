@@ -8,24 +8,30 @@ export const personalInfo = {
   firstName: "Mrittick",
   lastName: "Deb",
   roles: [
+    "Software Testing Engineer",
     "Full Stack Developer",
-    "ML Engineer",
-    "Flutter Developer",
+    "AI/ML & RAG Engineer",
+    "React Native & Flutter Developer",
     "Open Source Contributor",
     "Competitive Programmer",
   ],
-  bio: `I’m a Computer Science engineer focused on building production-grade, real-time software systems that integrate intelligent machine learning workflows. My work spans full-stack platforms, distributed architectures, and applied AI — from agentic RAG research systems to real-time collaborative interview simulators and offline-first mobile applications.\n\nI specialize in designing scalable backend infrastructures, low-latency event systems, and end-to-end product experiences that move from research ideas to deployed software. Alongside core engineering, I work with machine learning and data science to build practical AI features such as semantic retrieval, fairness-aware evaluation, and NLP-driven analysis.\n\nOutside product building, I sharpen problem-solving through competitive programming and deepen security thinking through hands-on offensive learning platforms.`,
-  location: "Siliguri, West Bengal, India",
+  bio: `I’m a Computer Science engineer currently working as a Software Testing Engineer at Econship Tech Private Limited, focused on AI-driven test automation, full-stack platforms, real-time architectures, and applied AI. My work spans scalable web systems, agentic RAG research platforms, collaborative interview simulators, and cross-platform mobile applications (React Native & Flutter).\n\nI specialize in designing resilient backend infrastructures, low-latency event systems, automated Playwright/Appium pipelines, and end-to-end products that move from concept to production. Alongside engineering, I build practical AI features such as semantic retrieval, LLM orchestration, and automated quality engineering.\n\nOutside product building, I sharpen problem-solving through competitive programming (1000+ DSA problems), write systems engineering deep dives on Medium, and deepen security thinking on TryHackMe.`,
+  location: "Navi Mumbai, Maharashtra, India",
   email: "debmrittick@gmail.com",
-  resumeUrl: "/cv/FEBGENCVMRITTICKDEB.pdf",
+  resumeUrl: "https://drive.google.com/file/d/1r54wCGia9axjqGmvNb7iHxcHk2pC6W_S/view?usp=sharing",
 };
 
 export const socialLinks = [
-  { name: "GitHub", url: "https://github.com/lordinsane07", icon: "github" },
+  { name: "GitHub", url: "https://github.com/mrittickdeb", icon: "github" },
   {
     name: "LinkedIn",
     url: "https://www.linkedin.com/in/mrittick-deb-600763275/",
     icon: "linkedin",
+  },
+  {
+    name: "Medium",
+    url: "https://medium.com/@lordinsane",
+    icon: "medium",
   },
   {
     name: "LeetCode",
@@ -78,7 +84,7 @@ export const stats = [
   { label: "Projects Built", value: 8, suffix: "+" },
   { label: "LeetCode Contests", value: 25, suffix: "%", prefix: "Top " },
   { label: "TryHackMe", value: 7, suffix: "%", prefix: "Top " },
-  { label: "CGPA", value: 8.05, suffix: "/10", decimals: 2 },
+  { label: "CGPA", value: 8.3, suffix: "/10", decimals: 2 },
 ];
 
 export interface Skill {
@@ -104,50 +110,43 @@ export const skillCategories: SkillCategory[] = [
     ],
   },
   {
-    category: "Mobile",
-    skills: [
-      { name: "Flutter 3.13+" },
-      { name: "Dart 3.0+" },
-      { name: "Bloc" },
-      { name: "Riverpod" },
-      { name: "Hive" },
-      { name: "SQLite/SQLCipher" },
-      { name: "FCM" },
-    ],
-  },
-  {
-    category: "Full-Stack",
+    category: "Frontend & Mobile",
     skills: [
       { name: "React.js 18" },
       { name: "Next.js" },
+      { name: "React Native" },
       { name: "Tailwind CSS" },
-      { name: "Node.js 18+" },
-      { name: "Express.js" },
-      { name: "MongoDB" },
-      { name: "PostgreSQL" },
-      { name: "MySQL" },
-      { name: "Firebase" },
-      { name: "Supabase" },
-      { name: "Redis" },
-      { name: "WebRTC" },
+      { name: "Flutter 3.13+" },
+      { name: "Bloc" },
+      { name: "Riverpod" },
+      { name: "Hive" },
     ],
   },
   {
-    category: "Real-Time & APIs",
+    category: "Backend & Real-Time",
     skills: [
+      { name: "Node.js 18+" },
+      { name: "Express.js" },
+      { name: "RESTful API" },
       { name: "Socket.io" },
       { name: "WebSocket" },
-      { name: "RESTful API" },
+      { name: "WebRTC" },
+      { name: "BullMQ" },
+      { name: "LiveKit" },
+      { name: "Yjs" },
       { name: "JWT" },
       { name: "OAuth 2.0" },
-      { name: "OpenAI API" },
-      { name: "Cloudinary API" },
-      { name: "Brevo SMTP" },
-      { name: "Groq" },
-      { name: "RapidAPI" },
-      { name: "Judge0" },
-      { name: "LiveKit" },
-      { name: "Resend" },
+    ],
+  },
+  {
+    category: "Databases",
+    skills: [
+      { name: "PostgreSQL" },
+      { name: "MySQL" },
+      { name: "MongoDB" },
+      { name: "Redis" },
+      { name: "SQLite/SQLCipher" },
+      { name: "SSMS" },
     ],
   },
   {
@@ -155,15 +154,23 @@ export const skillCategories: SkillCategory[] = [
     skills: [
       { name: "Docker" },
       { name: "Docker Compose" },
-      { name: "GitHub Actions CI/CD" },
+      { name: "GitHub Actions" },
+      { name: "Jenkins" },
       { name: "Nginx" },
-      { name: "AWS EC2" },
+      { name: "AWS" },
       { name: "Git" },
-      { name: "Postman" },
       { name: "Linux" },
-      { name: "Power BI" },
-      { name: "Jupyter Notebook" },
-      { name: "Cloudinary" },
+      { name: "Claude Code" },
+    ],
+  },
+  {
+    category: "Testing",
+    skills: [
+      { name: "Playwright" },
+      { name: "Selenium" },
+      { name: "Appium" },
+      { name: "Jest" },
+      { name: "Postman API" },
     ],
   },
   {
@@ -171,13 +178,11 @@ export const skillCategories: SkillCategory[] = [
     skills: [
       { name: "LangChain" },
       { name: "LangGraph" },
-      { name: "LLM Orchestration" },
-      { name: "Agentic AI" },
-      { name: "RAG Pipelines" },
       { name: "HuggingFace" },
+      { name: "Scikit-Learn" },
       { name: "TensorFlow" },
       { name: "PyTorch" },
-      { name: "Scikit-Learn" },
+      { name: "RAG Pipelines" },
     ],
   },
 ];
@@ -192,24 +197,49 @@ export interface Experience {
 
 export const experiences: Experience[] = [
   {
-    company: "Aossie",
-    role: "Open Source Contributor",
-    duration: "Nov 2025 – Present",
+    company: "Econship Tech Private Limited",
+    role: "Software Testing Engineer (Full-Time) · Navi Mumbai",
+    duration: "Sep 2026 – Present",
     isActive: true,
     bullets: [
-      "Contributed to the Resonate open-source project by building Flutter UI components and submitting 2-3 pull requests to the core repository",
-      "Resolved UI and functional issues, collaborating with maintainers through GitHub code reviews",
+      "Built end-to-end web and mobile automation frameworks with AI-assisted test generation and self-healing flows",
+      "Automated REST API validation suites and complex SQL verification checks to safeguard backend integrity",
+      "Engineered reusable test utilities and fixtures to accelerate debugging and streamline CI releases",
+      "Technologies: Playwright, Appium, TypeScript, JavaScript, Python, MySQL, SSMS, Postman API, Claude Code",
     ],
   },
   {
-    company: "Summer Training Program",
-    role: "Training Intern",
-    duration: "Jun 2025 – Jul 2025",
+    company: "AASAMEDCHEM",
+    role: "Software Development Intern (Full-Stack Developer) · Jalandhar",
+    duration: "Jun 2026 – Aug 2026",
     isActive: false,
     bullets: [
-      "Built 2 end-to-end ML and full-stack applications processing 15,000+ real-world data records",
-      "Improved model performance by 25% over baseline through feature engineering and hyperparameter tuning",
-      "Deployed scalable web solutions supporting real-time ML predictions using Streamlit and MERN stack",
+      "Authored 7 mentorship docs and integrated a real-time admin notification engine across the marketplace using Pusher WebSockets",
+      "Built an admin broadcast engine, direct chat routing, order lifecycle tracking, and role-based access controls",
+      "Implemented a debounced abort fetcher to resolve severe query race conditions, and fixed Pusher duplication, UI layouts, merge conflicts, and unit conversion logic",
+      "Technologies: Next.js, TypeScript, Prisma, Neon Postgres, NextAuth.js, Pusher, Zod",
+    ],
+  },
+  {
+    company: "Rmia Health Care (OPC) Pvt. Ltd.",
+    role: "Full-Stack Developer (Contract) · Remote",
+    duration: "Dec 2025 – Mar 2026",
+    isActive: false,
+    bullets: [
+      "Built RMDOCTO, a healthcare app with OTP auth for 100+ staff and real-time tracking (rmdocto.in · Play Store)",
+      "Built APIs for inventory, rosters, and attendance logs, cutting manual effort by ~60%",
+      "Technologies: MongoDB, Node.js, Next.js, Express.js, React Native, Tailwind CSS",
+    ],
+  },
+  {
+    company: "Aossie — Resonate App",
+    role: "Open-Source Flutter Contributor · Remote",
+    duration: "Nov 2025 – Apr 2026",
+    isActive: false,
+    bullets: [
+      "Delivered reusable Flutter UI components per Material Design 3, improving codebase consistency",
+      "Fixed 3+ critical widget tree defects — layout overflow, state, and gesture issues",
+      "Raised 3 PRs via structured GitHub workflows with well-documented, quality-focused fixes",
     ],
   },
 ];
@@ -240,7 +270,7 @@ export const projects: Project[] = [
       "Cloudinary",
       "Docker",
     ],
-    githubUrl: "https://github.com/lordinsane07/Leave-Manager",
+    githubUrl: "https://github.com/mrittickdeb/Leave-Manager",
     liveUrl: "https://leave-manager-mu.vercel.app/dashboard",
     image: "/projects/leavemanager.png",
     featured: true,
@@ -259,7 +289,7 @@ export const projects: Project[] = [
       "Docker",
       "Nginx",
     ],
-    githubUrl: "https://github.com/lordinsane07/ResearchGPT",
+    githubUrl: "https://github.com/mrittickdeb/ResearchGPT",
     liveUrl: "https://researchgpt-demo.vercel.app",
     image: "/projects/researchgpt.png",
     featured: true,
@@ -279,7 +309,7 @@ export const projects: Project[] = [
       "Redis",
       "Docker",
     ],
-    githubUrl: "https://github.com/lordinsane07/PrepSync",
+    githubUrl: "https://github.com/mrittickdeb/PrepSync",
     liveUrl: "https://prepsync-demo.vercel.app",
     image: "/projects/prepsync.png",
     featured: true,
@@ -298,8 +328,8 @@ export const projects: Project[] = [
       "Riverpod",
       "AWS EC2",
     ],
-    githubUrl: "https://github.com/lordinsane07/DeliberateApp",
-    downloadUrl: "https://github.com/lordinsane07/DeliberateApp",
+    githubUrl: "https://github.com/mrittickdeb/DeliberateApp",
+    downloadUrl: "https://github.com/mrittickdeb/DeliberateApp",
     image: "/projects/deliberate.png",
     featured: false,
   },
@@ -317,8 +347,8 @@ export const projects: Project[] = [
       "Docker",
       "FCM",
     ],
-    githubUrl: "https://github.com/lordinsane07/Offline-First-Task-Manager",
-    downloadUrl: "https://github.com/lordinsane07/Offline-First-Task-Manager",
+    githubUrl: "https://github.com/mrittickdeb/Offline-First-Task-Manager",
+    downloadUrl: "https://github.com/mrittickdeb/Offline-First-Task-Manager",
     image: "/projects/taskmanager.png",
     featured: false,
   },
@@ -334,7 +364,7 @@ export const projects: Project[] = [
       "Recharts",
       "Lucide React",
     ],
-    githubUrl: "https://github.com/lordinsane07/FINFLOW",
+    githubUrl: "https://github.com/mrittickdeb/FINFLOW",
     liveUrl: "https://finflow-cyan.vercel.app/",
     image: "/projects/expensetracker.png",
     featured: false,
@@ -344,7 +374,7 @@ export const projects: Project[] = [
     description:
       "Privacy-focused academic planner with schedule conflict detection, progress analytics, and a unique hand-crafted journal aesthetic — zero dependencies, runs entirely in the browser.",
     techStack: ["Vanilla JavaScript", "HTML5", "CSS3", "LocalStorage"],
-    githubUrl: "https://github.com/lordinsane07/Lumina-SmartStudyPlanner",
+    githubUrl: "https://github.com/mrittickdeb/Lumina-SmartStudyPlanner",
     liveUrl: "https://lumina-study-planner.vercel.app/",
     image: "/projects/lumina.png",
     featured: false,
@@ -363,7 +393,7 @@ export const projects: Project[] = [
       "NumPy",
     ],
     githubUrl:
-      "https://github.com/lordinsane07/STUDENT-DEPRESSION-PREDICTION-MODEL",
+      "https://github.com/mrittickdeb/STUDENT-DEPRESSION-PREDICTION-MODEL",
     liveUrl:
       "https://student-depression-prediction-model-mrittickdeb.streamlit.app/",
     image: "/projects/studentdepression.jpg",
@@ -376,7 +406,7 @@ export const education = {
   university: "Lovely Professional University",
   location: "Punjab, India",
   duration: "Aug 2023 – Present",
-  cgpa: "8.05 / 10",
+  cgpa: "8.30 / 10",
 };
 
 export interface Certification {
@@ -433,20 +463,33 @@ export interface Achievement {
 
 export const achievements: Achievement[] = [
   {
+    title: "Centific Premier Hackathon 2.0",
+    description:
+      "Selected (Aegis.ai Challengers) after clearing the AI Systems Engineering hiring test; invited to build production-grade AI agents in Hyderabad",
+    icon: "rocket",
+  },
+  {
+    title: "The Big Code 2026 — Google",
+    description:
+      "Advanced to Round 1, ranking among the Top 15,000 participants nationwide",
+    icon: "sparkles",
+  },
+  {
     title: "LeetCode — Global Top 25%",
     description:
-      "Ranked in top 25% globally in Weekly & Biweekly Contests",
+      "Global Elite Top 25% in contests with 1000+ DSA problems solved across LeetCode, Codeforces & GFG",
     icon: "trophy",
   },
   {
     title: "TryHackMe — Top 7%",
-    description: "Ranked among 4M+ global users with hands-on security fundamentals",
+    description:
+      "Ranked among 4M+ global users with strong command over Networks, Linux & Web Security",
     icon: "shield",
   },
   {
     title: "Open Source Contributor",
     description:
-      "Active contributor to Aossie's Resonate project on GitHub",
+      "Active contributor to Aossie's Resonate Flutter project on GitHub",
     icon: "gitBranch",
   },
 ];

@@ -455,7 +455,7 @@ export default function Projects() {
                     }}
                 >
                     <motion.a
-                        href="https://github.com/lordinsane07"
+                        href="https://github.com/mrittickdeb"
                         target="_blank"
                         rel="noopener noreferrer"
                         whileHover={{ scale: 1.05, boxShadow: "0 0 30px var(--accent-cyan-glow), 0 0 60px rgba(0,0,0,0.3)" }}
