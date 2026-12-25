@@ -5,6 +5,7 @@ import { Heart } from "lucide-react";
 import {
     FaGithub,
     FaLinkedin,
+    FaMedium,
     FaInstagram,
     FaXTwitter,
 } from "react-icons/fa6";
@@ -13,6 +14,7 @@ import { personalInfo, socialLinks, navLinks } from "@/data/portfolio";
 const footerSocials = [
     { icon: FaGithub, url: socialLinks.find((s) => s.name === "GitHub")?.url },
     { icon: FaLinkedin, url: socialLinks.find((s) => s.name === "LinkedIn")?.url },
+    { icon: FaMedium, url: socialLinks.find((s) => s.name === "Medium")?.url },
     { icon: FaInstagram, url: socialLinks.find((s) => s.name === "Instagram")?.url },
     { icon: FaXTwitter, url: socialLinks.find((s) => s.name === "Twitter")?.url },
 ];

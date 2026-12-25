@@ -6,6 +6,7 @@ import { Send, Mail, MapPin, ArrowUpRight } from "lucide-react";
 import {
     FaGithub,
     FaLinkedin,
+    FaMedium,
     FaInstagram,
     FaXTwitter,
 } from "react-icons/fa6";
@@ -20,6 +21,7 @@ import { personalInfo, socialLinks } from "@/data/portfolio";
 const contactSocials = [
     { icon: FaGithub, name: "GitHub", url: socialLinks.find((s) => s.name === "GitHub")?.url },
     { icon: FaLinkedin, name: "LinkedIn", url: socialLinks.find((s) => s.name === "LinkedIn")?.url },
+    { icon: FaMedium, name: "Medium", url: socialLinks.find((s) => s.name === "Medium")?.url },
     { icon: SiLeetcode, name: "LeetCode", url: socialLinks.find((s) => s.name === "LeetCode")?.url },
     { icon: SiCodeforces, name: "Codeforces", url: socialLinks.find((s) => s.name === "Codeforces")?.url },
     { icon: SiGeeksforgeeks, name: "GFG", url: socialLinks.find((s) => s.name === "GeeksforGeeks")?.url },

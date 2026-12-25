@@ -6,6 +6,7 @@ import { ArrowDown, MapPin } from "lucide-react";
 import {
     FaGithub,
     FaLinkedin,
+    FaMedium,
     FaInstagram,
     FaXTwitter,
 } from "react-icons/fa6";
@@ -26,6 +27,7 @@ const ThreeBackground = dynamic(() => import("./ThreeBackground"), {
 const heroSocials = [
     { icon: FaGithub, url: socialLinks.find((s) => s.name === "GitHub")?.url, label: "GitHub" },
     { icon: FaLinkedin, url: socialLinks.find((s) => s.name === "LinkedIn")?.url, label: "LinkedIn" },
+    { icon: FaMedium, url: socialLinks.find((s) => s.name === "Medium")?.url, label: "Medium" },
     { icon: SiLeetcode, url: socialLinks.find((s) => s.name === "LeetCode")?.url, label: "LeetCode" },
     { icon: SiCodeforces, url: socialLinks.find((s) => s.name === "Codeforces")?.url, label: "Codeforces" },
     { icon: SiGeeksforgeeks, url: socialLinks.find((s) => s.name === "GeeksforGeeks")?.url, label: "GFG" },
