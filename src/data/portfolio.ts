@@ -18,7 +18,7 @@ export const personalInfo = {
   bio: `I’m a Computer Science engineer currently working as a Software Testing Engineer at Econship Tech Private Limited, focused on AI-driven test automation, full-stack platforms, real-time architectures, and applied AI. My work spans scalable web systems, agentic RAG research platforms, collaborative interview simulators, and cross-platform mobile applications (React Native & Flutter).\n\nI specialize in designing resilient backend infrastructures, low-latency event systems, automated Playwright/Appium pipelines, and end-to-end products that move from concept to production. Alongside engineering, I build practical AI features such as semantic retrieval, LLM orchestration, and automated quality engineering.\n\nOutside product building, I sharpen problem-solving through competitive programming (1000+ DSA problems), write systems engineering deep dives on Medium, and deepen security thinking on TryHackMe.`,
   location: "Navi Mumbai, Maharashtra, India",
   email: "debmrittick@gmail.com",
-  resumeUrl: "https://drive.google.com/file/d/1r54wCGia9axjqGmvNb7iHxcHk2pC6W_S/view?usp=sharing",
+  resumeUrl: "/cv/MrittickJanCV2027.pdf",
 };
 
 export const socialLinks = [
